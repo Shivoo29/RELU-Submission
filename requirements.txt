@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+thefuzz
+python-Levenshtein
+lxml
+urllib3
+python-dotenv
+websockets
